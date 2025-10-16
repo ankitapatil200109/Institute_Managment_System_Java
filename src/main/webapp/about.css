@@ -1,0 +1,47 @@
+/* .hero-about {
+    background-image: url(imges/about-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+} */
+
+@media(min-width:992px) {
+    .navbar {
+        margin: 10px 300px;
+        font-size: 20px;
+
+
+    }
+
+    li:hover {
+        text-decoration: underline;
+
+
+    }
+
+    .text-box {
+        position: absolute;
+        margin: 200px 30px;
+    }
+
+    .card:hover {
+        transform: rotateY(30px);
+    }
+
+
+
+
+
+
+}
+
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: #fff;
+
+    width: 100%;
+
+}
